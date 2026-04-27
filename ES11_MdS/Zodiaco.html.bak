@@ -1,0 +1,99 @@
+<html>
+<head>
+    <title></title>
+	<style>
+	body
+	{
+       background-color: black;
+    }
+	td
+	{
+	background-image: url('./immagini/stelle.gif');
+	}
+	.nome
+	{
+    color :red;
+	font-family: "Monotype Corsiva", cursive;
+	text-align:center;
+	width: 30;
+	height:40;
+	}
+	.nomeCe{
+		    color: red;
+			font-family: "Monotype Corsiva", cursive;
+			text-align: center;
+		}
+	.Grande
+	{
+	    background-image:none;
+		color :white;
+		font-family: "Monotype Corsiva", cursive;
+		text-align:center;
+	}
+			
+	</style>
+</head>
+<body link ="red" vlink="yellow">
+<center>
+    <table width="1000" cellpadding="10" border="3">
+	     <tr>
+		    <td colspan= "3" class="nomeCe" align ="center"><h1>I SEGNI DELLO ZODIACO</h1></td>
+		 </tr>
+		 
+		 <tr>
+		    <td class="nome" href ="" >
+			    <u>Ariete</u>
+			   <img src = "./immagini/ariete.gif">
+			</td>
+			
+			<td class="nome" href ="">
+			     <u>Bilancia</u>
+			   <img src = "./immagini/Bilancia.gif">
+			</td>
+			<td rowspan = "6" class ="Grande" >
+			    LO ZODIACO è una fascia della volta celeste che si distende da una parte e dall'altra rispetto al cammino apparente del Sole intorno alla Terra. 
+				È opportuno dire subito che segni e costellazioni dello Zodiaco sono entità ben distinte: i segni sono essenzialmente dei simboli, mentre le costellazioni sono una realtà visibile. I segni sono 12 e i loro nomi, ben noti, sono: Ariete, Toro, Gemelli, Cancro, Leone, Vergine, Bilancia, Scorpione, Sagittario, Capricorno, Acquario, Pesci. 
+				Le costellazioni sono invece 13, perché alle 12 che danno il nome ai segni si deve aggiungere quella di Ofiuco, che viene attraversata come le altre da Sole, Luna e pianeti, e si trova fra Scorpione e Sagittario (per l'esattezza bisognerebbe elencare fra le costellazioni dello Zodiaco anche la Balena, che però viene percorsa dal Sole per un tratto molto breve). 
+                <img src = "./immagini/zodiaco.gif">
+				<p>A tutti i segni viene attribuita la medesima ampiezza di 30 gradi, mentre le costellazioni hanno ampiezze differenti; per esempio, quella del Cancro è piccola, al contrario delle costellazioni del Leone e della Vergine, che sono molto estese. Sole, Luna e pianeti si muovono nello Zodiaco e, per stabilire la loro posizione, si parte dal cosiddetto "punto equinoziale di primavera", che è un punto in cui si intersecano il cerchio descritto dal Sole nel suo moto apparente intorno alla Terra (cerchio chiamato eclittica) e l'equatore celeste (che divide il cielo nei due emisferi boreale e australe). 
+
+</p>
+				
+			  
+			</td>
+		 </tr>
+		 
+		 <tr>
+		    <td class="nome" href =""></td>
+			<td class="nome" href =""></td>
+		 </tr>
+		 
+		 <tr>
+		    <td class="nome" href =""></td>
+			<td class="nome" href =""></td>
+		 </tr>
+
+        <tr>
+		    <td class="nome" href =""></td>
+			<td class="nome" href =""></td>
+		 </tr>
+
+         <tr>
+		    <td class="nome" href =""></td>
+			<td class="nome" href =""></td>
+		 </tr>
+
+        <tr>
+		    <td class="nome" href =""></td>
+			<td class="nome" href =""></td>
+		 </tr>
+        
+		<tr>
+		    <td colspan= "3" background="./immagini/stelle.gif" face = "Monotype corsiva"></td>
+		 </tr>
+      		 
+		 
+	</table>
+	</center>
+</body>
+</html>
